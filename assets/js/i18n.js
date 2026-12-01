@@ -42,6 +42,7 @@ window.I18N = {
     'exp.pf.b2': 'Desarrollé una <strong>intranet de nómina</strong> que convierte exportaciones de timecards y asignaciones en libros de Excel formateados, con flujos de aprobación, acceso por roles y generación de PDF.',
     'exp.pf.b3': 'Integré <strong>Microsoft Graph</strong> (Planner, SharePoint y correo de Outlook) para que reportes, aprobaciones y tareas fluyan automáticamente por las herramientas que el equipo ya usa.',
     'exp.pf.b4': 'Desarrollé una plataforma de <strong>cambio de cheques y manejo de efectivo</strong> y herramientas de reportes financieros sobre infraestructura serverless multi-tenant (Neon + Vercel).',
+    'exp.pf.b5': 'Construí un <strong>kiosko de registro para eventos</strong>: una PWA a pantalla completa para tablets con flujo animado de varios pasos, panel de administración y exportación a CSV.',
 
     'exp.am.date': 'Ago 2023 — Dic 2024',
     'exp.am.b1': 'Gestioné cuentas de clientes y su ciclo semanal de nómina, lo que me dio conocimiento de primera mano de los procesos que luego <strong>automaticé como ingeniero</strong>.',
