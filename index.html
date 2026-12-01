@@ -1,601 +1,761 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andres Guanipa · Software Engineer &amp; Full-Stack Developer in Salt Lake City, Utah</title>
+  <meta name="description"
+    content="Andres Guanipa is a Software Engineer and Full-Stack Developer in Salt Lake City, Utah. He builds scalable systems for workforce scheduling, payroll processing and internal operations with Next.js, Prisma and PostgreSQL.">
+  <meta name="keywords"
+    content="Andres Guanipa, Andrés Guanipa, Software Engineer, Full-Stack Developer, Desarrollador Full-Stack, Ingeniero en Informática, Salt Lake City, Utah, TypeScript, Next.js, React, Node.js, PostgreSQL, freelance web developer">
+  <meta name="author" content="Andres Guanipa">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="format-detection" content="telephone=no">
+  <!-- Google Search Console: paste your verification token here and uncomment -->
+  <!-- <meta name="google-site-verification" content="YOUR_TOKEN"> -->
+  <link rel="canonical" href="https://andresguanipa.github.io/">
+  <link rel="alternate" hreflang="en" href="https://andresguanipa.github.io/">
+  <link rel="alternate" hreflang="es" href="https://andresguanipa.github.io/?lang=es">
+  <link rel="alternate" hreflang="x-default" href="https://andresguanipa.github.io/">
+  <link rel="me" href="https://github.com/andresguanipa">
+  <link rel="me" href="https://www.linkedin.com/in/andreseguanipa/">
 
-  <meta name="viewport"
-    content="width=device-width, user-scalable=no initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-  <link rel="shortcut icon" href="assets/img/favicon.ico" type="image/x-icon">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
-    integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
-    crossorigin="anonymous" />
-  <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
-    integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
-    crossorigin="anonymous" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@latest/dist/css/splide.min.css">
-  <link rel="StyleSheet" href="assets/css/bootstrap.min.css">
-  <link rel="StyleSheet" href="assets/css/style.css">
-  <link rel="StyleSheet" href="assets/css/experience.css">
-  <link rel="stylesheet" href="assets/css/responsive.css">
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200&display=swap" rel="stylesheet">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/54d0a6d30d.js" crossorigin="anonymous"></script>
+  <!-- Geo -->
+  <meta name="geo.region" content="US-UT">
+  <meta name="geo.placename" content="Salt Lake City">
 
+  <!-- Open Graph (LinkedIn, Facebook, WhatsApp, Slack…) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Andres Guanipa">
+  <meta property="og:url" content="https://andresguanipa.github.io/">
+  <meta property="og:title" content="Andres Guanipa · Software Engineer &amp; Full-Stack Developer">
+  <meta property="og:description"
+    content="Full-Stack Developer in Salt Lake City building payroll platforms, cash management systems and modern web apps with TypeScript, Next.js and PostgreSQL.">
+  <meta property="og:image" content="https://andresguanipa.github.io/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Andres Guanipa — Software Engineer · Full-Stack Developer">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="profile:first_name" content="Andres">
+  <meta property="profile:last_name" content="Guanipa">
+  <meta property="profile:username" content="andresguanipa">
 
-  <title>Andres Guanipa - Full-Stack Developer | Software Enginner</title>
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Andres Guanipa · Software Engineer &amp; Full-Stack Developer">
+  <meta name="twitter:description"
+    content="Full-Stack Developer in Salt Lake City building payroll platforms, cash management systems and modern web apps.">
+  <meta name="twitter:image" content="https://andresguanipa.github.io/assets/img/og-image.png">
+  <meta name="twitter:image:alt" content="Andres Guanipa — Software Engineer · Full-Stack Developer">
+
+  <!-- Icons & PWA -->
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any">
+  <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f7fb" media="(prefers-color-scheme: light)">
+
+  <!-- Structured data for Google (Person / WebSite / ProfilePage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://andresguanipa.github.io/#person",
+        "name": "Andres Guanipa",
+        "alternateName": "Andrés Guanipa",
+        "url": "https://andresguanipa.github.io/",
+        "image": "https://res.cloudinary.com/dlvlxxe5t/image/upload/c_fill,g_face,w_640,h_640,q_auto,f_auto/v1681355006/personal/WhatsApp_Image_2023-02-28_at_22.14.31_tmedpd.jpg",
+        "jobTitle": "Software Engineer",
+        "hasCredential": [
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "Computer Engineering (Cum Laude)" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Next.js: The React framework for production" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Java Spring" },
+          { "@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "English for Developers" }
+        ],
+        "description": "Software Engineer and Full-Stack Developer based in Salt Lake City, Utah.",
+        "email": "mailto:andreseguanipa1@gmail.com",
+        "worksFor": { "@type": "Organization", "name": "PF Staffing Services" },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Universidad Rafael Belloso Chacín (URBE)",
+          "address": { "@type": "PostalAddress", "addressLocality": "Maracaibo", "addressCountry": "VE" }
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Salt Lake City",
+          "addressRegion": "UT",
+          "addressCountry": "US"
+        },
+        "knowsLanguage": ["es", "en"],
+        "knowsAbout": [
+          "Software Engineering", "Full-Stack Development", "TypeScript", "JavaScript", "React", "Next.js",
+          "React Native", "Java", "Node.js", "Express", "Python", "Spring Boot", "PostgreSQL", "MySQL", "MongoDB",
+          "Prisma", "PDFLib", "Drizzle ORM", "Tailwind CSS", "Docker", "Vercel", "Microsoft Graph", "Progressive Web Apps"
+        ],
+        "sameAs": [
+          "https://github.com/andresguanipa",
+          "https://www.linkedin.com/in/andreseguanipa/",
+          "https://www.instagram.com/andres_guanipa/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://andresguanipa.github.io/#website",
+        "url": "https://andresguanipa.github.io/",
+        "name": "Andres Guanipa",
+        "description": "Portfolio of Andres Guanipa, Software Engineer and Full-Stack Developer.",
+        "inLanguage": ["en", "es"],
+        "publisher": { "@id": "https://andresguanipa.github.io/#person" }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://andresguanipa.github.io/#profilepage",
+        "url": "https://andresguanipa.github.io/",
+        "name": "Andres Guanipa · Software Engineer & Full-Stack Developer",
+        "isPartOf": { "@id": "https://andresguanipa.github.io/#website" },
+        "mainEntity": { "@id": "https://andresguanipa.github.io/#person" },
+        "dateModified": "2026-12-01"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Sora:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preconnect" href="https://res.cloudinary.com">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+  <script>
+    // Apply saved theme/lang before paint to avoid flashes.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', t);
+        var q = (location.search.match(/[?&]lang=(en|es)/) || [])[1];
+        var l = q || localStorage.getItem('lang');
+        if (!l) l = (navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en';
+        document.documentElement.setAttribute('lang', l);
+      } catch (e) { }
+    })();
+  </script>
 </head>
 
 <body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-  <div class="contenedor">
+  <!-- ================= NAV ================= -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#top" class="nav__logo" aria-label="Andres Guanipa — home">
+        <span class="nav__logo-mark">AG</span>
+        <span class="nav__logo-text">Andres Guanipa</span>
+      </a>
 
-    <div class="menu">
-
-      <nav id="nabvar" class="navbar navbar-expand-lg navbar navbar-dark">
-        <div class="container-fluid">
-          <a class="navbar-brand">Eng. Andres Guanipa</a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link" href="#me">About me</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#experience">Experience</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#skills">Skills</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#extra">Extra</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="#interests">Interests</a>
-              </li>
-            </ul>
-          </div>
-        </div>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
+      <div class="nav__actions">
+        <button class="icon-btn lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+          <span class="lang-toggle__opt" data-lang="en">EN</span>
+          <span class="lang-toggle__opt" data-lang="es">ES</span>
+        </button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.5" />
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+          </svg>
+        </button>
+        <button class="icon-btn nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"
+          aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+      <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__status reveal">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero.status">Software Engineer at PF Staffing Services · Salt Lake City, UT</span>
+          </p>
+
+          <h1 class="hero__title reveal" style="--d: 80ms">
+            <span data-i18n="hero.hi">Hi, I'm</span>
+            <span class="hero__name gradient-text">Andres Guanipa</span>
+          </h1>
+
+          <p class="hero__role reveal" style="--d: 160ms">
+            <span class="mono">&gt;</span>
+            <span id="typedRole" class="hero__typed"></span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero__lead reveal" style="--d: 240ms" data-i18n="hero.lead">
+            I build software that real teams depend on every day — workforce scheduling, payroll processing, financial reporting tools and modern web apps — end to end, from the database to the pixels.
+          </p>
+
+          <div class="hero__cta reveal" style="--d: 320ms">
+            <a href="#projects" class="btn btn--primary magnetic">
+              <span data-i18n="hero.cta1">See my work</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--ghost magnetic" data-i18n="hero.cta2">Let's talk</a>
+          </div>
+
+          <ul class="hero__social reveal" style="--d: 400ms">
+            <li><a href="https://github.com/andresguanipa" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path
+                    d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z" />
+                </svg></a></li>
+            <li><a href="https://www.linkedin.com/in/andreseguanipa/" target="_blank" rel="noopener"
+                aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path
+                    d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+                </svg></a></li>
+            <li><a href="mailto:andreseguanipa1@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-10 6L2 7" />
+                </svg></a></li>
+            <li><a href="https://www.instagram.com/andres_guanipa/" target="_blank" rel="noopener"
+                aria-label="Instagram">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg></a></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual reveal" style="--d: 200ms">
+          <div class="avatar tilt">
+            <div class="avatar__ring" aria-hidden="true"></div>
+            <img
+              src="https://res.cloudinary.com/dlvlxxe5t/image/upload/c_fill,g_face,w_640,h_640,q_auto,f_auto/v1681355006/personal/WhatsApp_Image_2023-02-28_at_22.14.31_tmedpd.jpg"
+              alt="Andres Guanipa, Software Engineer" width="320" height="320" fetchpriority="high">
+            <div class="float-chip float-chip--1"><i class="devicon-typescript-plain colored"></i> TypeScript</div>
+            <div class="float-chip float-chip--2"><i class="devicon-nextjs-plain"></i> Next.js</div>
+            <div class="float-chip float-chip--3"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span><i class="devicon-typescript-plain"></i>TypeScript</span>
+        <span><i class="devicon-react-original"></i>React</span>
+        <span><i class="devicon-nextjs-plain"></i>Next.js</span>
+        <span><i class="devicon-nodejs-plain"></i>Node.js</span>
+        <span><i class="devicon-postgresql-plain"></i>PostgreSQL</span>
+        <span><i class="devicon-prisma-original"></i>Prisma</span>
+        <span><i class="devicon-tailwindcss-original"></i>Tailwind</span>
+        <span><i class="devicon-python-plain"></i>Python</span>
+        <span><i class="devicon-docker-plain"></i>Docker</span>
+        <span><i class="devicon-spring-original"></i>Spring Boot</span>
+        <span><i class="devicon-vercel-original"></i>Vercel</span>
+        <span><i class="devicon-azure-plain"></i>Microsoft Graph</span>
+      </div>
     </div>
 
-
-    <div class="content">
-
-      <div class="me" id="me">
-
-        <div class="photo">
-          <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1681355006/personal/WhatsApp_Image_2023-02-28_at_22.14.31_tmedpd.jpg"
-            class="me-photo">
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="section__head reveal">
+          <span class="eyebrow">01 · <span data-i18n="nav.about">About</span></span>
+          <h2 class="section__title" data-i18n="about.title">Engineer by training, builder by nature.</h2>
         </div>
 
-        <div data-aos-duration="2000" class="info">
-          <h1 class="name"><span id="name-typed"></span></h1>
-          <h4 class="junior"><span id="typed"></span></h4>
-          <br>
-          <div class="space">
-
-            <p title="Click to translate" onclick="traducirClick(0)" id="0">I'm a Software Engineer at Rafael Belloso
-              Chacín University (URBE) in Maracaibo,
-              Venezuela with very good grades. Currently living in the city of West Jordan, Utah, United States.</p>
-            <p title="Click to translate" onclick="traducirClick(1)" id="1">Passionate about what I do, I enjoy learning
-              new things and making amazing applications.</p>
-            <p title="Click to translate" onclick="traducirClick(2)" id="2">I am also a self-taught person. I am
-              constantly learning new things about <b>Programming</b> and <b>Web
-                Development</b> with almost two years in this profession.</p>
-            <p title="Click to translate" onclick="traducirClick(3)" id="3">I am a fast learner thanks to my enthusiasm
-              for technology.</p>
-            <p title="Click to translate" onclick="traducirClick(5)" id="5">Also, I think the only way to do a great
-              work is to love what you do.</p>
-
-            <span id="experience"></span>
-          </div>
-        </div>
-      </div>
-
-      <div class="back-white">
-
-        <div class="experience">
-          <h2 class="txt-pro"><span id="experience-typed"></span></h2>
-
-          <br>
-
-          <!--           
-  COLOR: 
-  #0E2F5A -->
-
-          <div class="space experience">
-
-            <div class="row">
-
-              <div class="col">
-                <div class="cardContainer inactive">
-                  <div class="card">
-                    <div class="side front">
-                      <div class="owl-carousel owl-theme" id="carousel">
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1677028223/personal/rn_kfwb3d.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1670203059/personal/1_nu7ujm.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1670203059/personal/2_uvdokx.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1670203059/personal/4_vl2rb7.png">
-                        </div>
-                      </div>
-                      <div class="info">
-                        <h2 class="h2">Development Engineer</h2>
-                        <p class="p">Perform enhancements and maintenance to the university's mobile application and develop REST services with microservices architecture.</p><br>
-                      </div>
-                      <p class="p center">
-                        <i class="icon-exp fab fa-react fa-2x"></i>
-                        <i class="icon-exp fa-brands fa-java fa-2x"></i>
-                        <i class="icon-exp fas fa-database fa-2x"></i>
-                        <i class="icon-exp fa-brands fa-docker fa-2x"></i>
-                        <i class="icon-exp fa-brands fa-gitlab fa-2x"></i>
-
-                      </p>
-                    </div>
-                    <div class="side back">
-                      <div class="info">
-                        <h2 class="h2">Full Stack</h2>
-                        <div class="reviews">
-                          </svg>
-                          <p class="p">Full-time/On-site</p><br>
-                        </div>
-                        <ul>
-                          <li class="li">Frontend: React Native</li>
-                          <ul>
-                            <li class="li">EXPO</li>
-                          </ul><br>
-                          <li class="li">Backend: Spring boot</li>
-                          <ul>
-                            <li class="li">HIBERNATE</li>
-                            <li class="li">JDBC</li>
-                            <li class="li">MYBATIS</li>
-                            <li class="li">JASPER</li>
-                            <li class="li">JWT</li>
-                          </ul><br>
-                          <li class="li">Database: Sybase</li>
-                        </ul>
-
-                        <hr>
-                        <p class="p">Company: <a style="color: rgb(4, 6, 37); text-decoration: underline;"
-                            href="https://www.servieduca.net/" target="_blank">SERVIEDUCA</a></p>
-                        <p class="p">11/2022 - 05/2023</p><br>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col">
-                <div class="cardContainer inactive">
-                  <div class="card">
-                    <div class="side front">
-                      <div class="owl-carousel owl-theme" id="carousel">
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388287/personal/pro-2-1_quvnxv.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388282/personal/pro-2-2_k9voem.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388282/personal/pro-2-3_vtpo9c.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388282/personal/pro-2-4_xireri.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388282/personal/pro-2-5_mvnzdd.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388282/personal/pro-2-6_ihjphx.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388282/personal/pro-2-7_cu1znh.png">
-                        </div>
-                      </div>
-                      <div class="info">
-                        <h2 class="h2">Full Stack Developer</h2>
-                        <p class="p">Develop a registration, control and payment
-                          of invoices web application for
-                          Enmanuelle Drugstore hosted on the web.</p><br>
-                      </div>
-                      <p class="p center">
-                        <i class="icon-exp fab fa-react fa-2x"></i>
-                        <i class="icon-exp fab fa-node fa-2x"></i>
-                        <i class="icon-exp fas fa-database fa-2x"></i>
-                        <i class="icon-exp fa-brands fa-github fa-2x"></i>
-                      </p>
-                    </div>
-                    <div class="side back">
-                      <div class="info">
-                        <h2 class="h2">Full Stack</h2>
-                        <div class="reviews">
-                          </svg>
-                          <p class="p">Freelancer/Remote</p><br>
-                        </div>
-                        <ul class="ul">
-                          <li class="li">Frontend: React</li>
-                          <ul>
-                            <li class="li">BOOTSTRAP</li>
-                            <li class="li">AXIOS</li>
-                            <li class="li">REACT-HTML-TABLE-TO-EXCEL</li>
-                          </ul><br>
-                          <li class="li">Backend: Node - Express</li>
-                          <ul>
-                            <li class="li">SEQUELIZE</li>
-                            <li class="li">JWT</li>
-                            <li class="li">MD5</li>
-                            <li class="li">JOI</li>
-                          </ul><br>
-                          <li class="li">Database: MySQL</li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-
-              <div class="col">
-                <div class="cardContainer inactive">
-                  <div class="card">
-                    <div class="side front">
-                      <div class="owl-carousel owl-theme" id="carousel">
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388287/personal/pro-1-1_lp0sqa.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388287/personal/pro-1-3_dngj8v.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388286/personal/pro-1-2_nqu0g0.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388286/personal/pro-1-4_kiurod.png">
-                        </div>
-                        <div class="item">
-                          <img
-                            src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388287/personal/pro-1-5_q3f35t.png">
-                        </div>
-                      </div>
-                      <div class="info">
-                        <h2 class="h2">Full Stack Developer</h2>
-                        <p class="p">Develop a registration and collection control
-                          web application for Lago Mall, hosted
-                          on
-                          the
-                          web.</p><br>
-                      </div>
-                      <p class="p center">
-                        <i class="icon-exp fab fa-react fa-2x"></i>
-                        <i class="icon-exp fab fa-node fa-2x"></i>
-                        <i class="icon-exp fas fa-database fa-2x"></i>
-                        <i class="icon-exp fa-brands fa-github fa-2x"></i>
-                      </p>
-                    </div>
-                    <div class="side back">
-                      <div class="info">
-                        <h2 class="h2">Full Stack</h2>
-                        <div class="reviews">
-                          </svg>
-                          <p class="p">Freelancer/Remote</p><br>
-                        </div>
-                        <ul class="ul">
-                          <li class="li">Frontend: React</li>
-                          <ul>
-                            <li class="li">BOOTSTRAP</li>
-                            <li class="li">AXIOS</li>
-                            <li class="li">REACT-HTML-TABLE-TO-EXCEL</li>
-                            <li class="li">FILE-SAVER</li>
-                          </ul><br>
-                          <li class="li">Backend: Node - Express</li>
-                          <ul>
-                            <li class="li">SEQUELIZE</li>
-                            <li class="li">JWT</li>
-                            <li class="li">MD5</li>
-                            <li class="li">JOI</li>
-                            <li class="li">HTML-PDF</li>
-                          </ul><br>
-                          <li class="li">Database: MySQL</li>
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-
-            </div>
-
+        <div class="about__grid">
+          <div class="about__text reveal" style="--d: 100ms">
+            <p data-i18n="about.p1">I'm a <strong>Software Engineer at PF Staffing Services</strong> in Utah, where I
+              design and build scalable systems that streamline <strong>workforce scheduling, payroll processing and
+                internal operations</strong> with Next.js, Prisma and PostgreSQL.</p>
+            <p data-i18n="about.p2">Before moving into engineering full-time I worked as an <strong>Account
+                Manager</strong>, so I bring a blend of business understanding and engineering expertise. I've led
+              projects in process automation, financial reporting tools and multi-tenant serverless architectures
+              deployed on <strong>Neon</strong> and <strong>Vercel</strong>.</p>
+            <p data-i18n="about.p3">I graduated <strong>Cum Laude in Computer Engineering</strong> from Universidad
+              Rafael Belloso Chacín (URBE) in Maracaibo, Venezuela, and I'm passionate about continuous learning, clean
+              architecture and using technology to create real business impact.</p>
+            <p class="quote" data-i18n="about.quote">"The only way to do great work is to love what you do."</p>
           </div>
 
-        </div>
-
-        <span id="skills"></span>
-
-
-        <br>
-        <hr />
-        <br>
-
-        <div class="info">
-          <h2 class="txt-pro"><span id="skills-typed"></span></h2>
-          <br>
-
-          <div class="skills-container">
-
-            <div class="skills1">
-
-              <h4 class="txt-pro skills">JAVASCRIPT</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 210px;">
-              </div>
-              <br>
-              <br>
-
-              <h4 class="txt-pro skills">REACT</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 160px;">
-              </div>
-              <br>
-              <br>
-
-              <h4 class="txt-pro skills">NODE (EXPRESS)</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 195px;">
-              </div>
-              <br>
-              <br>
-
-              <h4 class="txt-pro skills">SPRING BOOT</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1000" style="margin-left: 185px;">
-              </div>
-              <br>
-              <br>
-
-              <h4 class="txt-pro skills">PHP</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 160px;">
-              </div>
-              <br>
-              <br>
-
-
-
+          <div class="stats reveal" style="--d: 200ms">
+            <div class="stat">
+              <span class="stat__num" data-count="5" data-suffix="+">0</span>
+              <span class="stat__label" data-i18n="stats.years">years building software</span>
             </div>
-
-            <div class="skills2">
-
-              <h4 class="txt-pro skills">MYSQL</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 225px;">
-              </div>
-              <br>
-              <br>
-
-              <h4 class="txt-pro skills">POSTGRESQL</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 170px;">
-              </div>
-              <br>
-              <br>
-
-              <h4 class="txt-pro skills">MONGODB</h4>
-              <div class="line-skills"></div>
-              <div class="circle-skills" data-aos="fade-right" data-aos-duration="1500" style="margin-left: 200px;">
-              </div>
-              <br>
-              <br>
-
-
-              <span id="extra"></span>
-
+            <div class="stat">
+              <span class="stat__num" data-count="15" data-suffix="+">0</span>
+              <span class="stat__label" data-i18n="stats.projects">production projects shipped</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="2">0</span>
+              <span class="stat__label" data-i18n="stats.langs">languages I work in (EN · ES)</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num" data-count="60" data-suffix="+">0</span>
+              <span class="stat__label" data-i18n="stats.repos">repositories on GitHub</span>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <div class="me">
-
-        <h2>Extra</h2>
-        <br>
-
-        <div class="splide" id="splideExperience">
-          <div class="splide__track">
-            <ul class="splide__list">
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664399868/personal/2_wqxlgd.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664399868/personal/1_scn666.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664400232/personal/cpanel_scetox.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664399045/personal/nodemailer_pduwes.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664411341/personal/1_yfls45.png"
-                  loading="lazy">
-              </li>
-
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1668219818/personal/hibernate_paihav.png"
-                  loading="lazy">
-              </li>
-
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1668219993/personal/jwt_q7o8ik.png"
-                  loading="lazy">
-              </li>
-
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664399285/personal/socket_zxe50y.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664400100/personal/redux_tdgvga.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664399607/personal/bootstrap_jgcnrc.png"
-                  loading="lazy">
-              </li>
-              <li class="splide__slide">
-                <img src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664397064/personal/materialize_lxr6wm.png"
-                  loading="lazy">
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <!--         <div class="owl-carousel owl-theme" id="carousel">
-          <div class="item">
-            <img src="./assets/img/4.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/9.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/5.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/11.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/10.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/7.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/6.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-          <div class="item">
-            <img src="./assets/img/8.png" class="img-slider" width="200px" height="200px" loading="lazy">
-          </div>
-
-        </div> -->
-      </div>
-
-      <div class="back-white" id="interests">
-
-        <div class="info">
-          <h2 class="txt-pro"><span id="interest-typed"></span></h2>
-          <br>
-          <div class="space">
-
-            <p class="txt-pro" style="font-size: 110%" title="Click to translate" onclick="traducirClick(30)" id="30">In
-              my free time I like to watch series and movies, I really like
-              Marvel Studios. Also, I like traveling, knowing new places, new people
-              and their customs.</p>
-            <p class="txt-pro" style="font-size: 110%" title="Click to translate" onclick="traducirClick(31)" id="31">I
-              aspire in the future to know cities such as Rome, Paris and
-              Venice.</p>
-
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <footer>
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section section--alt" id="experience">
       <div class="container">
-        <div class="row py-2">
-          <div class="col d-flex justify-content-center align-items-center" style="padding-top: 2%;">
-            <hr class="divider" />
-            <ul class="icons d-flex justify-content-around m-0">
-              <a class="icon fab fa-whatsapp fa-2x whatsapp"
-                href="https://api.whatsapp.com/send/?phone=584123152616&text&app_absent=0" target="_blank"></a>
-              <a class="icon fab fa-instagram fa-2x instagram" href="https://www.instagram.com/andres_guanipa/"
-                target="_blank"></a>
-              <a class="icon fab fa-linkedin-in fa-2x linkedln" href="https://www.linkedin.com/in/andreseguanipa/"
-                target="_blank"></a>
-              <a class="icon fas fa-at fa-2x gmail" href="mailto:andreseguanipa1@gmail.com?Subject=Contact%20me"
-                target="_blank"></a>
-              <a class="icon fa-brands fa-github fa-2x github" href="https://github.com/andresguanipa"
-                target="_blank"></a>
-              <a class="icon fa-solid fa-user-graduate fa-2x graduate"
-                href="https://drive.google.com/drive/folders/1JmBA2DG6HnvWZqgd81JmyZfH-RUXYbrb?usp=sharing"
-                target="_blank"></a>
-
-            </ul>
-            <hr class="divider" />
-          </div>
+        <div class="section__head reveal">
+          <span class="eyebrow">02 · <span data-i18n="nav.experience">Experience</span></span>
+          <h2 class="section__title" data-i18n="exp.title">Where I've been building.</h2>
         </div>
-        <div class="row">
-          <div class="col">
-            <div class="d-flex">
-              <div class="w-100 copyright-text">
-                <p class="d-block text-center text-white"><i class="far fa-copyright" style="color: white;"></i> Andres
-                  Guanipa - 2023</p>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card card">
+              <div class="timeline__meta">
+                <span class="badge badge--live" data-i18n="exp.now">Current</span>
+                <span class="mono" data-i18n="exp.pf.date">May 2024 — Present</span>
+              </div>
+              <h3>Software Engineer</h3>
+              <p class="timeline__company">PF Staffing Services · <span data-i18n="exp.pf.place">Utah, United
+                  States</span></p>
+              <ul class="timeline__list">
+                <li data-i18n="exp.pf.b1">Design and build scalable systems for <strong>workforce scheduling, payroll
+                    processing</strong> and internal operations with Next.js, Prisma and PostgreSQL.</li>
+                <li data-i18n="exp.pf.b2">Built a <strong>payroll intranet</strong> that turns timecard and assignment
+                  exports into formatted Excel workbooks, with approval workflows, role-based access and PDF generation.
+                </li>
+                <li data-i18n="exp.pf.b3">Integrated <strong>Microsoft Graph</strong> (Planner, SharePoint and Outlook
+                  mail) so reports, approvals and tasks flow automatically through the tools the team already uses.
+                </li>
+                <li data-i18n="exp.pf.b4">Developed a <strong>check-cashing and cash management</strong> platform and
+                  financial reporting tools on multi-tenant serverless infrastructure (Neon + Vercel).</li>
+              </ul>
+              <div class="tags">
+                <span>Next.js</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span><span>Neon</span><span>Vercel</span><span>PDFLib</span><span>Microsoft
+                  Graph</span>
               </div>
             </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card card">
+              <div class="timeline__meta">
+                <span class="badge" data-i18n="exp.full">Full-time</span>
+                <span class="mono" data-i18n="exp.am.date">Aug 2023 — Dec 2024</span>
+              </div>
+              <h3>Account Manager</h3>
+              <p class="timeline__company">PF Staffing Services · <span data-i18n="exp.pf.place">Utah, United
+                  States</span></p>
+              <ul class="timeline__list">
+                <li data-i18n="exp.am.b1">Managed client accounts and their weekly payroll cycle, which gave me
+                  first-hand knowledge of the processes I later <strong>automated as an engineer</strong>.</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card card">
+              <div class="timeline__meta">
+                <span class="badge" data-i18n="exp.full">Full-time</span>
+                <span class="mono" data-i18n="exp.urbe.date">Nov 2022 — May 2023</span>
+              </div>
+              <h3 data-i18n="exp.urbe.role">Full Stack &amp; Backend Development Engineer</h3>
+              <p class="timeline__company">Universidad Rafael Belloso Chacín (URBE) · Maracaibo, Venezuela</p>
+              <ul class="timeline__list">
+                <li data-i18n="exp.urbe.b1"><strong>Full Stack Development Engineer</strong> (Feb – May 2023):
+                  maintained and enhanced the university's mobile app built with React Native and Expo.</li>
+                <li data-i18n="exp.urbe.b2"><strong>Backend Development Engineer</strong> (Nov 2022 – Feb 2023):
+                  developed REST services in a microservices architecture with Spring Boot, Hibernate, MyBatis,
+                  JasperReports and JWT over Sybase.</li>
+              </ul>
+              <div class="tags">
+                <span>Java</span><span>Spring Boot</span><span>Hibernate</span><span>React Native</span><span>Expo</span><span>Sybase</span><span>GitLab</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card card">
+              <div class="timeline__meta">
+                <span class="badge" data-i18n="exp.free.badge">Freelance</span>
+                <span class="mono" data-i18n="exp.free.date">Jun 2021 — Mar 2022</span>
+              </div>
+              <h3>Full Stack Developer</h3>
+              <p class="timeline__company" data-i18n="exp.free.place">Self-employed · Maracaibo, Venezuela</p>
+              <ul class="timeline__list">
+                <li data-i18n="exp.free.b1">Delivered billing, collections and invoice management web apps for a
+                  shopping mall and a drugstore, with Excel and PDF exports.</li>
+              </ul>
+              <div class="tags">
+                <span>React</span><span>Node.js</span><span>Express</span><span>Sequelize</span><span>MySQL</span><span>JWT</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card card">
+              <div class="timeline__meta">
+                <span class="badge" data-i18n="exp.edu">Education</span>
+                <span class="mono">2018 — 2022</span>
+              </div>
+              <h3 data-i18n="exp.edu.role">Computer Engineering · Cum Laude</h3>
+              <p class="timeline__company">Universidad Rafael Belloso Chacín (URBE) · Maracaibo, Venezuela</p>
+              <ul class="timeline__list">
+                <li data-i18n="exp.edu.b1">Graduated <strong>Cum Laude</strong> in August 2022.</li>
+                <li data-i18n="exp.edu.b2">Certifications: <strong>Next.js: The React framework for
+                    production</strong>, <strong>Java Spring</strong> and <strong>English for Developers</strong>.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">03 · <span data-i18n="nav.projects">Projects</span></span>
+          <h2 class="section__title" data-i18n="proj.title">Selected work.</h2>
+          <p class="section__sub" data-i18n="proj.sub">Most of my recent work lives in private repositories for
+            clients and employers, so here's what each one does and how it's built.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter is-active" data-filter="all" data-i18n="proj.f.all">All</button>
+          <button class="filter" data-filter="work" data-i18n="proj.f.work">Work</button>
+          <button class="filter" data-filter="client" data-i18n="proj.f.client">Clients</button>
+          <button class="filter" data-filter="personal" data-i18n="proj.f.personal">Personal</button>
+        </div>
+
+        <div class="projects">
+
+          <article class="project card tilt reveal" data-cat="work">
+            <div class="project__art" style="--c1:#10b981;--c2:#84cc16">
+              <div class="window">
+                <div class="window__bar"><i></i><i></i><i></i></div>
+                <div class="window__body sheet">
+                  <div class="sheet__row h"><b></b><b></b><b></b><b></b></div>
+                  <div class="sheet__row"><b></b><b></b><b></b><b></b></div>
+                  <div class="sheet__row"><b></b><b></b><b></b><b></b></div>
+                  <div class="sheet__row"><b></b><b></b><b></b><b></b></div>
+                  <div class="sheet__row"><b></b><b></b><b></b><b></b></div>
+                  <div class="sheet__check">✓ Approved</div>
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="project__kind" data-i18n="proj.kind.work">Work · PF Staffing</span>
+              <h3>Payroll Intranet</h3>
+              <p data-i18n="proj.payroll">Weekly payroll reporting for many client companies: generates formatted
+                Excel workbooks from CSV exports, runs Ready/Approve workflows per Account Manager, auto-builds PDFs and
+                syncs with Planner, SharePoint and Outlook.</p>
+              <div class="tags"><span>Next.js</span><span>NextAuth</span><span>ExcelJS</span><span>Microsoft
+                  Graph</span><span>PostgreSQL</span></div>
+            </div>
+          </article>
+
+          <article class="project card tilt reveal" data-cat="work">
+            <div class="project__art" style="--c1:#f59e0b;--c2:#ef4444">
+              <div class="window">
+                <div class="window__body cash">
+                  <div class="cash__bill"></div>
+                  <div class="cash__bill"></div>
+                  <div class="cash__bill"></div>
+                  <div class="cash__total mono">$ 1,240.00</div>
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="project__kind" data-i18n="proj.kind.work">Work · PF Staffing</span>
+              <h3>Smart Cash</h3>
+              <p data-i18n="proj.cash">Check-cashing and cash register platform that talks to cash-recycler machines,
+                tracks denominations per register, closings and losses, with a separate hardware-free cloud edition for
+                reports and administration.</p>
+              <div class="tags"><span>Next.js</span><span>Prisma</span><span>Neon</span><span>Device
+                  integration</span><span>Vercel</span></div>
+            </div>
+          </article>
+
+          <article class="project card tilt reveal" data-cat="client">
+            <div class="project__art" style="--c1:#ec4899;--c2:#8b5cf6">
+              <div class="window">
+                <div class="window__body kiosk">
+                  <div class="kiosk__steps"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+                  <div class="kiosk__badge">
+                    <span class="kiosk__avatar"></span>
+                    <b></b><b class="short"></b>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="project__kind" data-i18n="proj.kind.client2">Client · Events</span>
+              <h3 data-i18n="proj.kiosk.t">Event Registration Kiosk</h3>
+              <p data-i18n="proj.kiosk">Full-screen PWA for tablets: a 4-step animated check-in that fills a live
+                badge, adapts to the on-screen keyboard, shows a review QR code and resets itself — plus an admin panel
+                with multi-event support and CSV export.</p>
+              <div class="tags"><span>Next.js</span><span>Framer Motion</span><span>Tailwind v4</span><span>Neon</span><span>PWA</span></div>
+            </div>
+          </article>
+
+          <article class="project card tilt reveal" data-cat="personal">
+            <div class="project__art" style="--c1:#059669;--c2:#064e3b">
+              <div class="window">
+                <div class="window__body cards">
+                  <div class="pcard">A<span>♠</span></div>
+                  <div class="pcard red">K<span>♥</span></div>
+                  <div class="cards__count mono">RC +3 · TC +1.5</div>
+                </div>
+              </div>
+            </div>
+            <div class="project__body">
+              <span class="project__kind" data-i18n="proj.kind.personal">Personal · Open source</span>
+              <h3>Blackjack Trainer</h3>
+              <p data-i18n="proj.bj">Bilingual PWA to learn and practice Hi-Lo card counting: drills for values,
+                running and true count, and a full table with up to 4 players, splits, doubles, insurance and a teaching
+                mode. Works offline.</p>
+              <div class="tags"><span>Vanilla JS</span><span>PWA</span><span>Service Worker</span><span>i18n</span></div>
+              <div class="project__links">
+                <a href="https://github.com/andresguanipa/blackjack" target="_blank" rel="noopener"
+                  class="link-arrow">GitHub →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card tilt reveal" data-cat="client">
+            <div class="project__art project__art--img">
+              <img loading="lazy"
+                src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388287/personal/pro-1-1_lp0sqa.png"
+                alt="Lago Mall collections app">
+            </div>
+            <div class="project__body">
+              <span class="project__kind" data-i18n="proj.kind.freelance">Freelance · 2021–2022</span>
+              <h3>Lago Mall · Collections</h3>
+              <p data-i18n="proj.lago">Registration and collections control for a shopping mall's tenants, with Excel
+                and PDF exports.</p>
+              <div class="tags"><span>React</span><span>Express</span><span>Sequelize</span><span>MySQL</span></div>
+            </div>
+          </article>
+
+          <article class="project card tilt reveal" data-cat="client">
+            <div class="project__art project__art--img">
+              <img loading="lazy"
+                src="https://res.cloudinary.com/dlvlxxe5t/image/upload/v1664388287/personal/pro-2-1_quvnxv.png"
+                alt="Drugstore invoices app">
+            </div>
+            <div class="project__body">
+              <span class="project__kind" data-i18n="proj.kind.freelance">Freelance · 2021–2022</span>
+              <h3 data-i18n="proj.drug.t">Drugstore · Invoices</h3>
+              <p data-i18n="proj.drug">Registration, control and payment of supplier invoices for Enmanuelle
+                Drugstore.</p>
+              <div class="tags"><span>React</span><span>Express</span><span>JWT</span><span>MySQL</span></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">04 · <span data-i18n="nav.skills">Skills</span></span>
+          <h2 class="section__title" data-i18n="skills.title">The toolbox.</h2>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group card reveal">
+            <div class="skill-group__icon">⌘</div>
+            <h3 data-i18n="skills.front">Frontend</h3>
+            <ul class="chips">
+              <li><i class="devicon-typescript-plain colored"></i>TypeScript</li>
+              <li><i class="devicon-react-original colored"></i>React 19</li>
+              <li><i class="devicon-nextjs-plain"></i>Next.js</li>
+              <li><i class="devicon-react-original colored"></i>React Native</li>
+              <li><i class="devicon-tailwindcss-original colored"></i>Tailwind CSS</li>
+              <li><i class="devicon-framermotion-original"></i>Framer Motion</li>
+              <li><i class="devicon-redux-original colored"></i>Redux</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal" style="--d: 80ms">
+            <div class="skill-group__icon">{ }</div>
+            <h3 data-i18n="skills.back">Backend</h3>
+            <ul class="chips">
+              <li><i class="devicon-nodejs-plain colored"></i>Node.js · Express</li>
+              <li><i class="devicon-python-plain colored"></i>Python</li>
+              <li><i class="devicon-java-plain colored"></i>Java</li>
+              <li><i class="devicon-spring-original colored"></i>Spring Boot</li>
+              <li><i class="devicon-prisma-original"></i>Prisma</li>
+              <li>Drizzle ORM</li>
+              <li>REST APIs · JWT</li>
+              <li>NextAuth · Better Auth</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal" style="--d: 160ms">
+            <div class="skill-group__icon">⛁</div>
+            <h3 data-i18n="skills.data">Data</h3>
+            <ul class="chips">
+              <li><i class="devicon-postgresql-plain colored"></i>PostgreSQL</li>
+                            <li>Neon</li>
+              <li><i class="devicon-mysql-original colored"></i>MySQL</li>
+              <li><i class="devicon-mongodb-plain colored"></i>MongoDB</li>
+              <li>Sybase</li>
+              <li data-i18n="skills.excel">Excel &amp; PDF reporting (PDFLib)</li>
+            </ul>
+          </div>
+
+          <div class="skill-group card reveal" style="--d: 240ms">
+            <div class="skill-group__icon">☁</div>
+            <h3 data-i18n="skills.cloud">Cloud &amp; Tools</h3>
+            <ul class="chips">
+              <li><i class="devicon-vercel-original"></i>Vercel</li>
+              <li><i class="devicon-docker-plain colored"></i>Docker</li>
+              <li><i class="devicon-git-plain colored"></i>Git · GitHub</li>
+              <li><i class="devicon-azure-plain colored"></i>Microsoft Graph</li>
+              <li>PWA</li>
+              <li data-i18n="skills.ai">AI-assisted development</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="strengths reveal">
+          <div class="strength">
+            <h4 data-i18n="str.1.t">End-to-end ownership</h4>
+            <p data-i18n="str.1">From requirements meetings to deploy: data model, API, UI, docs and handoff.</p>
+          </div>
+          <div class="strength">
+            <h4 data-i18n="str.2.t">Business + engineering</h4>
+            <p data-i18n="str.2">A former Account Manager — I understand the operation before I automate it.</p>
+          </div>
+          <div class="strength">
+            <h4 data-i18n="str.3.t">Bilingual</h4>
+            <p data-i18n="str.3">Spanish (native) and English — I build and communicate in both.</p>
           </div>
         </div>
       </div>
-    </footer>
+    </section>
 
-  </div>
+    <!-- ================= INTERESTS ================= -->
+    <section class="section" id="interests">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">05 · <span data-i18n="int.eyebrow">Beyond code</span></span>
+          <h2 class="section__title" data-i18n="int.title">When I'm not shipping.</h2>
+        </div>
+        <div class="interests">
+          <div class="interest card reveal"><span class="interest__emoji">🎬</span>
+            <p data-i18n="int.1">Series and movies — big Marvel Studios fan.</p>
+          </div>
+          <div class="interest card reveal" style="--d: 80ms"><span class="interest__emoji">✈️</span>
+            <p data-i18n="int.2">Traveling, meeting new people and learning their customs. Rome, Paris and Venice are
+              on the list.</p>
+          </div>
+          <div class="interest card reveal" style="--d: 160ms"><span class="interest__emoji">🃏</span>
+            <p data-i18n="int.3">Turning hobbies into side projects — like a card-counting trainer.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-    integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-    crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-    integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-    crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-    crossorigin="anonymous"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"
-    integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw=="
-    crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@latest/dist/js/splide.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="https://kit.fontawesome.com/254490d439.js" crossorigin="anonymous"></script>
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__box reveal">
+          <span class="eyebrow">06 · <span data-i18n="nav.contact">Contact</span></span>
+          <h2 class="contact__title" data-i18n="contact.title">Have a project in mind?<br><span
+              class="gradient-text">Let's build it.</span></h2>
+          <p class="contact__sub" data-i18n="contact.sub">I'm open to freelance projects and new opportunities.
+            Write me and I'll get back to you soon.</p>
 
-  <script src="./assets/js/translated.js"></script>
-  <script src="assets/js/bootstrap.min.js"></script>
-  <script src="assets/js/script.js"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+          <div class="contact__actions">
+            <a class="btn btn--primary btn--lg magnetic" href="mailto:andreseguanipa1@gmail.com?subject=Hello%20Andres">
+              andreseguanipa1@gmail.com
+            </a>
+            <button class="btn btn--ghost btn--lg" id="copyEmail" type="button" data-email="andreseguanipa1@gmail.com">
+              <span data-i18n="contact.copy">Copy email</span>
+            </button>
+          </div>
 
+          <div class="contact__links">
+            <a href="https://www.linkedin.com/in/andreseguanipa/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a href="https://github.com/andresguanipa" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://www.instagram.com/andres_guanipa/" target="_blank" rel="noopener">Instagram ↗</a>
+            <a href="https://drive.google.com/drive/folders/1JmBA2DG6HnvWZqgd81JmyZfH-RUXYbrb?usp=sharing"
+              target="_blank" rel="noopener" data-i18n="contact.cv">Résumé &amp; credentials ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Andres Guanipa · <span data-i18n="footer.made">Designed &amp; built with care in
+          Salt Lake City.</span></p>
+      <a href="#top" class="link-arrow" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
