@@ -68,7 +68,6 @@ window.I18N = {
     'proj.f.client': 'Clientes',
     'proj.f.personal': 'Personales',
     'proj.kind.work': 'Trabajo · PF Staffing',
-    'proj.kind.client2': 'Cliente · Eventos',
     'proj.kind.personal': 'Personal · Código abierto',
     'proj.kind.freelance': 'Freelance · 2021–2022',
     'proj.payroll': 'Reportes semanales de nómina para muchas empresas cliente: genera libros de Excel formateados a partir de CSV, gestiona flujos de Ready/Approve por Account Manager, crea PDFs automáticamente y se sincroniza con Planner, SharePoint y Outlook.',
